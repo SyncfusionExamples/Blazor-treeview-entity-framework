@@ -55,24 +55,25 @@ This sample demonstrates how to populate a Syncfusion [Blazor TreeView](https://
 2. Open the integrated terminal.
 3. Navigate to the project directory.
 
-```bash
-cd SQLTreeView
-```
+   ```bash
+   cd SQLTreeView
+   ```
+4. Open the following file and update the database connection string as required:
 
-4. Restore NuGet packages.
+   `Shared/DataAccess/DataContext.cs`
 
-```bash
-dotnet restore
-```
+5. Ensure the referenced SQL Server database is available.
+6. Restore NuGet packages.
 
-5. Run the project.
+   ```bash
+   dotnet restore
+   ```
 
-```bash
-dotnet run
-```
+7. Run the project.
 
-6. Open the local URL displayed in the terminal.
-7. Verify that data from the configured database is displayed in the TreeView component.
+   ```bash
+   dotnet run
+   ```
 
 ## Support and Feedback
 
