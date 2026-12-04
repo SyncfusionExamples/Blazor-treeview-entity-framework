@@ -19,16 +19,16 @@ This sample is a Blazor Web App with interactive WebAssembly render mode (.NET 1
 
 ## Prerequisites
 
-- [Visual Studio 2026](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio 2022 (version 17.14 or later)](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
 - [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 - SQL Server LocalDB (or any SQL Server instance, see the database note below)
 - Entity Framework Core
 - Syncfusion Blazor components
-- The sample database `NORTHWND.MDF` is included in `SQLTreeView/SQLTreeView.Shared/App_Data`
+- The sample database `NORTHWND.MDF` is included in `SQLTreeView/App_Data`
 
 ## How to Run the Project
 
-**Visual Studio 2026**
+**Visual Studio 2022**
 
 1. Clone or download this repository.
 2. Open the solution file:
@@ -40,9 +40,9 @@ This sample is a Blazor Web App with interactive WebAssembly render mode (.NET 1
 
    `SQLTreeView`
 
-5. By default, the sample attaches `SQLTreeView.Shared/App_Data/NORTHWND.MDF` to SQL Server LocalDB, so no path change is needed. To use another SQL Server, set the `TreeViewConnectionString` environment variable, or update the connection string in the following file:
+5. By default, the sample attaches `SQLTreeView/App_Data/NORTHWND.MDF` to SQL Server LocalDB, so no path change is needed. To use another SQL Server, set the `TreeViewConnectionString` environment variable, or update the connection string in the following file:
 
-   `SQLTreeView.Shared/DataAccess/OrganizationContext.cs`
+   `SQLTreeView/DataAccess/OrganizationContext.cs`
 
 6. Build the solution.
 7. Run the application using `Ctrl+F5`.
@@ -55,11 +55,11 @@ This sample is a Blazor Web App with interactive WebAssembly render mode (.NET 1
 3. Navigate to the Blazor Web App (server) project directory.
 
    ```bash
-   cd SQLTreeView/SQLTreeView
+   cd SQLTreeView
    ```
 4. Ensure the referenced SQL Server database is available. To use a different SQL Server instead of LocalDB, set the `TreeViewConnectionString` environment variable, or update the connection string in the following file:
 
-   `SQLTreeView/SQLTreeView.Shared/DataAccess/OrganizationContext.cs`
+   `SQLTreeView/DataAccess/OrganizationContext.cs`
 
 5. Restore NuGet packages.
 

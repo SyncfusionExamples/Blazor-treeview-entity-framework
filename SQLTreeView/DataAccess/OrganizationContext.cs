@@ -18,10 +18,10 @@ namespace SQLTreeView.Shared.DataAccess
             }
         }
 
-        // Attaches the NORTHWND.MDF file shipped in SQLTreeView.Shared/App_Data to LocalDB.
+        // Attaches the NORTHWND.MDF file shipped in the server project's App_Data folder to LocalDB.
         private static string GetLocalDbConnectionString()
         {
-            var mdfPath = Path.Combine("SQLTreeView.Shared", "App_Data", "NORTHWND.MDF");
+            var mdfPath = Path.Combine("App_Data", "NORTHWND.MDF");
             for (var dir = new DirectoryInfo(AppContext.BaseDirectory); dir != null; dir = dir.Parent)
             {
                 var candidate = Path.Combine(dir.FullName, mdfPath);
