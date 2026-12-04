@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates how to populate a Syncfusion [Blazor TreeView](https://www.syncfusion.com/blazor-components/blazor-treeview) using data stored in a SQL Server database and accessed through Entity Framework. The application uses a database-backed hierarchical data source to render nodes in the TreeView component, allowing developers to manage and display relational data in a structured tree format. The sample is useful for applications that require navigation structures, category hierarchies, organizational trees, or database-driven parent-child relationships.
+This sample is a Blazor Web App with interactive WebAssembly render mode (.NET 10). It demonstrates how to populate a Syncfusion [Blazor TreeView](https://www.syncfusion.com/blazor-components/blazor-treeview) using data stored in a SQL Server database and accessed through Entity Framework. The application uses a database-backed hierarchical data source to render nodes in the TreeView component, allowing developers to manage and display relational data in a structured tree format. The sample is useful for applications that require navigation structures, category hierarchies, organizational trees, or database-driven parent-child relationships.
 
 ## Key Features
 
@@ -19,16 +19,16 @@ This sample demonstrates how to populate a Syncfusion [Blazor TreeView](https://
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
-- SQL Server LocalDB
-- Entity Framework
+- [Visual Studio 2026](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+- SQL Server LocalDB (or any SQL Server instance, see the database note below)
+- Entity Framework Core
 - Syncfusion Blazor components
-- Access to the sample database used by the project
+- The sample database `NORTHWND.MDF` is included in `SQLTreeView/SQLTreeView.Shared/App_Data`
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
 2. Open the solution file:
@@ -40,40 +40,40 @@ This sample demonstrates how to populate a Syncfusion [Blazor TreeView](https://
 
    `SQLTreeView`
 
-5. Open the following file and update the database connection string as required:
+5. By default, the sample attaches `SQLTreeView.Shared/App_Data/NORTHWND.MDF` to SQL Server LocalDB, so no path change is needed. To use another SQL Server, set the `TreeViewConnectionString` environment variable, or update the connection string in the following file:
 
-   `Shared/DataAccess/DataContext.cs`
+   `SQLTreeView.Shared/DataAccess/OrganizationContext.cs`
 
-6. Ensure the referenced SQL Server database is available.
-7. Build the solution.
-8. Run the application using `Ctrl+F5`.
-9. Open the application URL displayed by Visual Studio after launch.
+6. Build the solution.
+7. Run the application using `Ctrl+F5`.
+8. Open the application URL displayed by Visual Studio after launch.
 
 **Visual Studio Code**
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the project directory.
+3. Navigate to the Blazor Web App (server) project directory.
 
    ```bash
-   cd SQLTreeView
+   cd SQLTreeView/SQLTreeView
    ```
-4. Open the following file and update the database connection string as required:
+4. Ensure the referenced SQL Server database is available. To use a different SQL Server instead of LocalDB, set the `TreeViewConnectionString` environment variable, or update the connection string in the following file:
 
-   `Shared/DataAccess/DataContext.cs`
+   `SQLTreeView/SQLTreeView.Shared/DataAccess/OrganizationContext.cs`
 
-5. Ensure the referenced SQL Server database is available.
-6. Restore NuGet packages.
+5. Restore NuGet packages.
 
    ```bash
    dotnet restore
    ```
 
-7. Run the project.
+6. Run the project.
 
    ```bash
    dotnet run
    ```
+
+7. Open the local application URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
